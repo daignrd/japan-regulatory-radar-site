@@ -3,6 +3,7 @@
 (() => {
   const pane = document.querySelector(".evidence");
   if (!pane) return;
+  const heading = pane.querySelector(".evidence-head");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
   const passages = new Map(
     [...pane.querySelectorAll(".passage")].map((el) => [el.dataset.passage, el]),
@@ -18,10 +19,11 @@
   // Scroll the pane, never the page, until the passage sits in the part of the pane on screen.
   const reveal = (el) => {
     const box = pane.getBoundingClientRect();
-    const top = Math.max(box.top, 0) + 12;
+    const top = Math.max(box.top, 0) + heading.offsetHeight;
     const bottom = Math.min(box.bottom, window.innerHeight) - 12;
+    if (bottom <= top) return;
     const rect = el.getBoundingClientRect();
-    if (rect.top >= top && rect.bottom <= bottom) return;
+    if (rect.top >= top - 1 && rect.bottom <= bottom + 1) return;
     pane.scrollBy({ top: rect.top - top, behavior: reduce.matches ? "auto" : "smooth" });
   };
 
@@ -37,7 +39,7 @@
 
   for (const claim of claims) {
     claim.addEventListener("pointerenter", (event) => {
-      if (event.pointerType === "mouse") show(claim.dataset.passage);
+      if (event.pointerType === "mouse" && claim.closest(".english")) show(claim.dataset.passage);
     });
     claim.addEventListener("focusin", () => show(claim.dataset.passage));
   }
@@ -45,12 +47,15 @@
     el.addEventListener("pointerenter", (event) => {
       if (event.pointerType === "mouse") show(number, false);
     });
+    el.addEventListener("focusin", () => show(number, false));
   }
   document.addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest('a.mark[href^="#p"]');
     if (!link) return;
     const number = link.getAttribute("href").slice(2);
-    if (!paneScrolls()) {
+    if (!passages.has(number)) return;
+    if (!paneScrolls() || !link.closest(".english")) {
       show(number, false);
       return;
     }
@@ -60,6 +65,10 @@
     passages.get(number)?.focus({ preventScroll: true });
   });
 
-  const fromHash = location.hash.match(/^#p(\d+)$/);
-  if (fromHash) show(fromHash[1]);
+  const followHash = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches(".claim, .passage")) show(target.dataset.passage);
+  };
+  window.addEventListener("hashchange", followHash);
+  followHash();
 })();
