@@ -1,11 +1,83 @@
 {
-  "built_at": "2026-10-31T06:28:41.878481+00:00",
+  "built_at": "2026-12-12T07:01:08.362752+00:00",
   "briefs": [
+    {
+      "story_id": "4de6e9ad0ff70978124b",
+      "path": "briefs/4de6e9ad0ff70978124b.html",
+      "source_listed_at": "2026-12-09",
+      "reviewed_at": "2026-12-12T06:58:32.037490+00:00"
+    },
+    {
+      "story_id": "835cbf69ae031b5df69c",
+      "path": "briefs/835cbf69ae031b5df69c.html",
+      "source_listed_at": "2026-12-04",
+      "reviewed_at": "2026-12-12T06:58:32.041759+00:00"
+    },
+    {
+      "story_id": "a808e152a11503cbb585",
+      "path": "briefs/a808e152a11503cbb585.html",
+      "source_listed_at": "2026-12-04",
+      "reviewed_at": "2026-12-12T06:58:32.039237+00:00"
+    },
+    {
+      "story_id": "695b342f9f7650b269ad",
+      "path": "briefs/695b342f9f7650b269ad.html",
+      "source_listed_at": "2026-11-27",
+      "reviewed_at": "2026-12-12T06:58:32.043334+00:00"
+    },
+    {
+      "story_id": "23dc22178b0a6e264be9",
+      "path": "briefs/23dc22178b0a6e264be9.html",
+      "source_listed_at": "2026-11-10",
+      "reviewed_at": "2026-12-12T06:58:32.046458+00:00"
+    },
+    {
+      "story_id": "94e865282b5fd9183b32",
+      "path": "briefs/94e865282b5fd9183b32.html",
+      "source_listed_at": "2026-11-10",
+      "reviewed_at": "2026-12-12T06:58:32.045264+00:00"
+    },
+    {
+      "story_id": "02753aba8c1a638422a5",
+      "path": "briefs/02753aba8c1a638422a5.html",
+      "source_listed_at": "2026-10-22",
+      "reviewed_at": "2026-12-12T06:58:32.048953+00:00"
+    },
+    {
+      "story_id": "5a19ea1cab5984616ce7",
+      "path": "briefs/5a19ea1cab5984616ce7.html",
+      "source_listed_at": "2026-10-06",
+      "reviewed_at": "2026-12-12T06:58:32.050497+00:00"
+    },
+    {
+      "story_id": "8fa2bdb522de1cd0d8cc",
+      "path": "briefs/8fa2bdb522de1cd0d8cc.html",
+      "source_listed_at": "2026-09-29",
+      "reviewed_at": "2026-12-12T06:58:32.051773+00:00"
+    },
+    {
+      "story_id": "b4bc44b90a7e69efd3e2",
+      "path": "briefs/b4bc44b90a7e69efd3e2.html",
+      "source_listed_at": "2026-09-25",
+      "reviewed_at": "2026-12-12T06:58:32.053188+00:00"
+    },
+    {
+      "story_id": "7f30d8a45b8d7037ea18",
+      "path": "briefs/7f30d8a45b8d7037ea18.html",
+      "source_listed_at": "2026-09-25",
+      "reviewed_at": "2026-12-12T06:58:32.052651+00:00"
+    },
+    {
+      "story_id": "f9695dc6a58e2a411152",
+      "path": "briefs/f9695dc6a58e2a411152.html",
+      "source_listed_at": "2026-09-15",
+      "reviewed_at": "2026-12-12T06:58:32.054346+00:00"
+    },
     {
       "story_id": "7505f9f4c9427d30e7b9",
       "path": "briefs/4cf32882f47d763328ef.html",
       "source_listed_at": "2026-09-03",
-      "reviewed_at": "2026-09-22T10:53:07.644778+00:00"
+      "reviewed_at": "2026-12-12T06:29:42.766827+00:00"
     },
     {
       "story_id": "5ebf6c0362ad9a2efc66",
@@ -18,6 +90,24 @@
       "path": "briefs/12789b319290f7abd113.html",
       "source_listed_at": "2026-08-13",
       "reviewed_at": "2026-09-22T10:53:10.516294+00:00"
+    },
+    {
+      "story_id": "cbf4fe438fe8386cc38c",
+      "path": "briefs/cbf4fe438fe8386cc38c.html",
+      "source_listed_at": "2026-08-05",
+      "reviewed_at": "2026-12-12T06:58:32.055878+00:00"
+    },
+    {
+      "story_id": "bccfc7633fbcdeaffab4",
+      "path": "briefs/bccfc7633fbcdeaffab4.html",
+      "source_listed_at": "2026-07-24",
+      "reviewed_at": "2026-12-12T06:58:32.057365+00:00"
+    },
+    {
+      "story_id": "8dacb3b4b4d3c1d0a0f8",
+      "path": "briefs/8dacb3b4b4d3c1d0a0f8.html",
+      "source_listed_at": "2026-07-07",
+      "reviewed_at": "2026-12-12T06:58:32.058763+00:00"
     }
   ],
   "retired": []
