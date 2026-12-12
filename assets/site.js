@@ -38,13 +38,15 @@
   };
 
   for (const claim of claims) {
-    claim.addEventListener("pointerenter", (event) => {
-      if (event.pointerType === "mouse" && claim.closest(".english")) show(claim.dataset.passage);
+    claim.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "mouse" && active !== claim.dataset.passage && claim.closest(".english")) {
+        show(claim.dataset.passage);
+      }
     });
     claim.addEventListener("focusin", () => show(claim.dataset.passage));
   }
   for (const [number, el] of passages) {
-    el.addEventListener("pointerenter", (event) => {
+    el.addEventListener("pointermove", (event) => {
       if (event.pointerType === "mouse") show(number, false);
     });
     el.addEventListener("focusin", () => show(number, false));
